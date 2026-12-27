@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "num_held_out_passages": 5,
+  "held_out_links": [
+    "https://en.wikibooks.org/wiki/Basic_Physics_of_Digital_Radiography/The_Computer",
+    "https://en.wikibooks.org/wiki/Introduction_to_Sociology/Race_and_Ethnicity",
+    "https://en.wikibooks.org/wiki/Wikijunior:The_Elements/Matter_Is_The_Stuff_Around_You",
+    "https://en.wikinews.org/wiki/UN_Security_Council_heads_to_Haiti_amid_political_instability",
+    "https://en.wikivoyage.org/wiki/East_African_Islands"
+  ],
+  "removed_question_ids": [
+    "https://en.wikibooks.org/wiki/Basic_Physics_of_Digital_Radiography/The_Computer::1",
+    "https://en.wikibooks.org/wiki/Basic_Physics_of_Digital_Radiography/The_Computer::2",
+    "https://en.wikibooks.org/wiki/Introduction_to_Sociology/Race_and_Ethnicity::1",
+    "https://en.wikibooks.org/wiki/Introduction_to_Sociology/Race_and_Ethnicity::2",
+    "https://en.wikibooks.org/wiki/Wikijunior:The_Elements/Matter_Is_The_Stuff_Around_You::1",
+    "https://en.wikibooks.org/wiki/Wikijunior:The_Elements/Matter_Is_The_Stuff_Around_You::2",
+    "https://en.wikinews.org/wiki/UN_Security_Council_heads_to_Haiti_amid_political_instability::1",
+    "https://en.wikinews.org/wiki/UN_Security_Council_heads_to_Haiti_amid_political_instability::2",
+    "https://en.wikivoyage.org/wiki/East_African_Islands::1",
+    "https://en.wikivoyage.org/wiki/East_African_Islands::2"
+  ]
+}

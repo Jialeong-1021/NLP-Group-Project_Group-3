@@ -1,0 +1,26 @@
+{
+  "config": "C4",
+  "language": "tam_Taml",
+  "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter_path": null,
+  "backend": "hf",
+  "subset": "full",
+  "seed": 42,
+  "num_shots": 5,
+  "max_new_tokens": 5,
+  "batch_size": 4,
+  "total_target_questions": 890,
+  "newly_evaluated_questions": 890,
+  "run_elapsed_seconds": 6401.49,
+  "hardware": {
+    "backend": "hf",
+    "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+    "adapter_path": null,
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "cuda_available": true,
+    "gpu_name": "Tesla T4",
+    "gpu_total_vram_gb": 14.56,
+    "gpu_max_allocated_gb": 3.5
+  },
+  "timestamp_utc": "2026-12-16T13:22:24.610135+00:00"
+}

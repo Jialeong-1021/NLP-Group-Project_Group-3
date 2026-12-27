@@ -1,0 +1,24 @@
+{
+  "config": "C4",
+  "language": "zho_Hans",
+  "model_name": "qwen2.5:1.5b",
+  "adapter_path": null,
+  "backend": "ollama",
+  "subset": "full",
+  "seed": 42,
+  "num_shots": 5,
+  "max_new_tokens": 5,
+  "total_target_questions": 890,
+  "newly_evaluated_questions": 890,
+  "run_elapsed_seconds": 2068.65,
+  "hardware": {
+    "backend": "ollama",
+    "model_name": "qwen2.5:1.5b",
+    "base_url": "http://localhost:11434",
+    "os": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "cpu_count": 16,
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU, 4096 MiB"
+  },
+  "timestamp_utc": "2026-12-09T14:33:40.410130+00:00"
+}

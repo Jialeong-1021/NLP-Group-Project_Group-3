@@ -1,0 +1,135 @@
+{
+  "seed": 42,
+  "raw_questions_per_language": 900,
+  "raw_distinct_passages": 488,
+  "held_out_passages": 5,
+  "removed_questions_per_language": 10,
+  "full_test_questions_per_language": 890,
+  "subset_450_questions_per_language": 450,
+  "languages": {
+    "zsm_Latn": {
+      "name": "Standard Malay",
+      "raw": {
+        "count": 900,
+        "distinct_passages": 488,
+        "answer_distribution": {
+          "A": 206,
+          "B": 251,
+          "C": 246,
+          "D": 197
+        },
+        "passage_char_mean": 532.7,
+        "passage_char_median": 519.5,
+        "passage_word_mean": 73.28,
+        "question_char_mean": 78.9
+      },
+      "test_full": {
+        "count": 890,
+        "distinct_passages": 483,
+        "answer_distribution": {
+          "A": 204,
+          "B": 249,
+          "C": 241,
+          "D": 196
+        },
+        "passage_char_mean": 533.39,
+        "passage_char_median": 520.5,
+        "passage_word_mean": 73.37,
+        "question_char_mean": 78.97
+      }
+    },
+    "eng_Latn": {
+      "name": "English",
+      "raw": {
+        "count": 900,
+        "distinct_passages": 488,
+        "answer_distribution": {
+          "A": 206,
+          "B": 251,
+          "C": 246,
+          "D": 197
+        },
+        "passage_char_mean": 478.69,
+        "passage_char_median": 460.0,
+        "passage_word_mean": 79.07,
+        "question_char_mean": 77.32
+      },
+      "test_full": {
+        "count": 890,
+        "distinct_passages": 483,
+        "answer_distribution": {
+          "A": 204,
+          "B": 249,
+          "C": 241,
+          "D": 196
+        },
+        "passage_char_mean": 479.46,
+        "passage_char_median": 460.5,
+        "passage_word_mean": 79.18,
+        "question_char_mean": 77.33
+      }
+    },
+    "zho_Hans": {
+      "name": "Simplified Chinese",
+      "raw": {
+        "count": 900,
+        "distinct_passages": 488,
+        "answer_distribution": {
+          "A": 206,
+          "B": 251,
+          "C": 246,
+          "D": 197
+        },
+        "passage_char_mean": 161.03,
+        "passage_char_median": 155.0,
+        "passage_word_mean": 7.64,
+        "question_char_mean": 21.72
+      },
+      "test_full": {
+        "count": 890,
+        "distinct_passages": 483,
+        "answer_distribution": {
+          "A": 204,
+          "B": 249,
+          "C": 241,
+          "D": 196
+        },
+        "passage_char_mean": 161.18,
+        "passage_char_median": 155.0,
+        "passage_word_mean": 7.65,
+        "question_char_mean": 21.73
+      }
+    },
+    "tam_Taml": {
+      "name": "Tamil",
+      "raw": {
+        "count": 900,
+        "distinct_passages": 488,
+        "answer_distribution": {
+          "A": 206,
+          "B": 251,
+          "C": 246,
+          "D": 197
+        },
+        "passage_char_mean": 559.04,
+        "passage_char_median": 536.0,
+        "passage_word_mean": 60.79,
+        "question_char_mean": 81.1
+      },
+      "test_full": {
+        "count": 890,
+        "distinct_passages": 483,
+        "answer_distribution": {
+          "A": 204,
+          "B": 249,
+          "C": 241,
+          "D": 196
+        },
+        "passage_char_mean": 560.04,
+        "passage_char_median": 538.0,
+        "passage_word_mean": 60.87,
+        "question_char_mean": 81.12
+      }
+    }
+  }
+}

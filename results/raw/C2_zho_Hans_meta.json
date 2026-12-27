@@ -1,0 +1,21 @@
+{
+  "config": "C2",
+  "language": "zho_Hans",
+  "model_name": "Qwen/Qwen2.5-7B-Instruct",
+  "adapter_path": null,
+  "backend": "hf",
+  "subset": "full",
+  "seed": 42,
+  "num_shots": 5,
+  "max_new_tokens": 5,
+  "batch_size": 2,
+  "total_target_questions": 890,
+  "newly_evaluated_questions": 0,
+  "run_elapsed_seconds": 0.0,
+  "hardware": {
+    "backend": "hf",
+    "model_name": "Qwen/Qwen2.5-7B-Instruct",
+    "note": "all rows cached"
+  },
+  "timestamp_utc": "2026-12-16T13:22:30.144676+00:00"
+}

@@ -1,0 +1,25 @@
+{
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "output_dir": "models/qwen2.5-1.5b-qlora",
+  "num_examples": 3000,
+  "source_breakdown": {
+    "RACE": 2550,
+    "SciQ": 450
+  },
+  "source_licenses": {
+    "RACE": "Research/non-commercial use (Lai et al., EMNLP 2017)",
+    "SciQ": "CC BY-NC 3.0 (Welbl et al., WNUT 2017)"
+  },
+  "max_seq_len": 512,
+  "epochs": 1,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "learning_rate": 0.0002,
+  "train_loss": 0.1557,
+  "training_seconds": 6629.86,
+  "training_minutes": 110.5,
+  "gpu_name": "Tesla T4",
+  "peak_vram_gb": 4.02,
+  "seed": 42,
+  "timestamp_utc": "2026-12-11T07:50:19.269316+00:00"
+}
